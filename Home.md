@@ -1,5 +1,5 @@
 \usepackage{amsmath}
-&alpha
+&alpha;
 
 
 
