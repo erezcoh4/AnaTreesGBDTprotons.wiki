@@ -1,7 +1,6 @@
-\usepackage{amsmath}
-&alpha;
+# AnaTreesGBDTprotons
 
 
 
-AnaTreesGBDTprotons is a package made for running **Gradient Boosted Decision Tree** classification of protons tracks on pandoraNu tracks from ${\mu}$BooNE
-grabbing ${\mu}$BooNE **AnalysisTree** information,
+AnaTreesGBDTprotons is a package made for running **Gradient Boosted Decision Tree** classification of protons tracks on pandoraNu tracks from &mu;BooNE
+grabbing &mu;BooNE **AnalysisTree** information,
